@@ -17,6 +17,12 @@ Project page: [Lipik](https://github.com/LipikLab/Lipik)
 
 
 
+## 🎨 Lipik Studio
+
+Make your own Lipik keyboard theme in your browser.
+
+**👉 [Open Lipik Studio](https://lipikstudio.pages.dev/)**
+
 ## Tech
 
 Android · Java · Kotlin
